@@ -10,7 +10,7 @@ Short-term forecast of bike availability at Vélib' stations in Paris. The proje
 | Containerisation (Docker Compose) |  done |
 | Deployment on an always-on server (Windows + Docker Desktop) |  done |
 | Automatic weekly backups |  done |
-| EDA and data cleaning |  in progress |
+| EDA and data cleaning |  done |
 | Feature engineering |  planned |
 | Baseline model |  planned |
 | LightGBM / Prophet, time-based split, rolling backtest |  planned |
