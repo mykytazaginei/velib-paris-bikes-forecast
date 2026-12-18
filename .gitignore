@@ -4,3 +4,4 @@ collector/raw_sample.json
 __pycache__
 *.pyc
 backups/
+*-checkpoint.ipynb
